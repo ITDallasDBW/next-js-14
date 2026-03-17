@@ -1,0 +1,12 @@
+14 vs 15
+params is/becomes Promise. So gotta async await.
+Is everything else about the transaction the same?
+
+app/posts/[id]/page.js works to fetch params BUT
+app/posts/[name]/post.js doesn't.
+What's the deal?
+
+Why does rfce give me 'page' but gives him 'Page'?
+
+30:33 Can't get posts to list under Post button
+Also-his doesn't require key for map. Mine does.
