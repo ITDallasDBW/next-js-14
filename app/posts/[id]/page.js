@@ -1,8 +1,8 @@
 // import React from 'react'
 
 async function Page({ params }) {
-      const { id } = await params
-      console.log(id)
+  const { id } = await params;
+  console.log(id);
 
   return <div>This is Post: {id}</div>;
 }

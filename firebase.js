@@ -6,12 +6,12 @@ import { getFirestore } from "firebase/firestore";
 
 // Your web app's Firebase configuration
 const firebaseConfig = {
-  apiKey: "AIzaSyBuUihBkn4wSlf-BTi1ma4msIq0YJK7QoU",
-  authDomain: "next14-cc-6b4d5.firebaseapp.com",
-  projectId: "next14-cc-6b4d5",
-  storageBucket: "next14-cc-6b4d5.firebasestorage.app",
-  messagingSenderId: "760220995523",
-  appId: "1:760220995523:web:36727b22fbd24870b67776",
+  apiKey: "AIzaSyAJzRj2fqT9A_0ubvrwLFzMUjo-EWPnass",
+  authDomain: "next14-cc-bcf7e.firebaseapp.com",
+  projectId: "next14-cc-bcf7e",
+  storageBucket: "next14-cc-bcf7e.firebasestorage.app",
+  messagingSenderId: "765912914601",
+  appId: "1:765912914601:web:aa6b0cc7ddac4143e0e7b8",
 };
 
 // Initialize Firebase

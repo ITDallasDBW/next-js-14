@@ -16,7 +16,7 @@ async function Page() {
       <ul>
         {posts.docs.map((p) => (
           // <li key={p.id}>
-          <li>{p.data().post}</li>
+          <li key={p.id}>{p.data().post}</li>
         ))}
       </ul>
     </div>
